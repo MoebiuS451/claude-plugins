@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "desktop-blue-marble",
-      "source": { "source": "github", "repo": "MoebiuS451/claude-desktop-blue-marble" },
+      "source": { "source": "url", "url": "https://github.com/MoebiuS451/claude-desktop-blue-marble.git" },
       "description": "Desktop Blue Marble: the Earth seen from orbit behind the Claude desktop app, with storms under the pointer and an orbit-ring context gauge.",
       "author": { "name": "Olivier BERTHIER Msc", "url": "https://github.com/MoebiuS451" },
       "homepage": "https://github.com/MoebiuS451/claude-desktop-blue-marble",
@@ -16,7 +16,7 @@
     },
     {
       "name": "desktop-event-horizon",
-      "source": { "source": "github", "repo": "MoebiuS451/claude-desktop-event-horizon" },
+      "source": { "source": "url", "url": "https://github.com/MoebiuS451/claude-desktop-event-horizon.git" },
       "description": "Desktop Event Horizon: a ray-traced supermassive black hole behind the Claude desktop app; the pointer slows time, a click feeds it matter.",
       "author": { "name": "Olivier BERTHIER Msc", "url": "https://github.com/MoebiuS451" },
       "homepage": "https://github.com/MoebiuS451/claude-desktop-event-horizon",
@@ -27,7 +27,7 @@
     },
     {
       "name": "desktop-fourfiveone",
-      "source": { "source": "github", "repo": "MoebiuS451/claude-desktop-fourfiveone" },
+      "source": { "source": "url", "url": "https://github.com/MoebiuS451/claude-desktop-fourfiveone.git" },
       "description": "Desktop FourFiveOne: a fluid-simulated fire along the bottom of the Claude desktop app, after Fahrenheit 451, with a context gauge in degrees Fahrenheit.",
       "author": { "name": "Olivier BERTHIER Msc", "url": "https://github.com/MoebiuS451" },
       "homepage": "https://github.com/MoebiuS451/claude-desktop-fourfiveone",
@@ -38,7 +38,7 @@
     },
     {
       "name": "desktop-matrix-rain",
-      "source": { "source": "github", "repo": "MoebiuS451/claude-desktop-matrix-rain" },
+      "source": { "source": "url", "url": "https://github.com/MoebiuS451/claude-desktop-matrix-rain.git" },
       "description": "Desktop Matrix Rain: animated digital rain behind the Claude desktop app, dark or light, with a context gauge and a cold-cache tint.",
       "author": { "name": "Olivier BERTHIER Msc", "url": "https://github.com/MoebiuS451" },
       "homepage": "https://github.com/MoebiuS451/claude-desktop-matrix-rain",
@@ -49,7 +49,7 @@
     },
     {
       "name": "usage-cadence",
-      "source": { "source": "github", "repo": "MoebiuS451/claude-usage-cadence" },
+      "source": { "source": "url", "url": "https://github.com/MoebiuS451/claude-usage-cadence.git" },
       "description": "Usage Cadence: a band above the prompt with 5-hour and 7-day usage, reset times and prompt-cache state. A fork of Ribbon by Jay E / RoboNuggets.",
       "author": { "name": "Olivier BERTHIER Msc", "url": "https://github.com/MoebiuS451" },
       "homepage": "https://github.com/MoebiuS451/claude-usage-cadence",
