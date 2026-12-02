@@ -49,11 +49,11 @@
     },
     {
       "name": "usage-cadence",
-      "source": { "source": "github", "repo": "MoebiuS451/claude-cadence" },
+      "source": { "source": "github", "repo": "MoebiuS451/claude-usage-cadence" },
       "description": "Usage Cadence: a band above the prompt with 5-hour and 7-day usage, reset times and prompt-cache state. A fork of Ribbon by Jay E / RoboNuggets.",
       "author": { "name": "Olivier BERTHIER Msc", "url": "https://github.com/MoebiuS451" },
-      "homepage": "https://github.com/MoebiuS451/claude-cadence",
-      "repository": "https://github.com/MoebiuS451/claude-cadence",
+      "homepage": "https://github.com/MoebiuS451/claude-usage-cadence",
+      "repository": "https://github.com/MoebiuS451/claude-usage-cadence",
       "license": "MIT",
       "category": "productivity",
       "keywords": ["usage", "rate-limit", "prompt-cache", "mod"]
