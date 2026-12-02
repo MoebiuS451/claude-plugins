@@ -23,7 +23,7 @@ Activer les mises à jour automatiques de la marketplace pour recevoir les nouve
 | `desktop-event-horizon` | Un trou noir supermassif en lancer de rayons ; le pointeur ralentit le temps, un clic l'alimente en matière | [claude-desktop-event-horizon](https://github.com/MoebiuS451/claude-desktop-event-horizon) |
 | `desktop-fourfiveone` | Un feu simulé en fluide au bas de l'app, d'après Fahrenheit 451, jauge de contexte en degrés Fahrenheit | [claude-desktop-fourfiveone](https://github.com/MoebiuS451/claude-desktop-fourfiveone) |
 | `desktop-matrix-rain` | Pluie numérique animée, sombre ou claire, jauge de contexte et teinte de cache froid | [claude-desktop-matrix-rain](https://github.com/MoebiuS451/claude-desktop-matrix-rain) |
-| `cadence` | Une bande au-dessus de la saisie : usage 5 heures et 7 jours, heures de remise à zéro, état du cache. Fork de Ribbon | [claude-cadence](https://github.com/MoebiuS451/claude-cadence) |
+| `usage-cadence` | Une bande au-dessus de la saisie : usage 5 heures et 7 jours, heures de remise à zéro, état du cache. Fork de Ribbon | [claude-cadence](https://github.com/MoebiuS451/claude-cadence) |
 
 Le préfixe `desktop-` désigne les fonds animés de l'app desktop. Chaque dépôt garde aussi sa propre marketplace à un plugin : les installations existantes continuent de se mettre à jour.
 

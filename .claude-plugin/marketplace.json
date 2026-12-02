@@ -48,9 +48,9 @@
       "keywords": ["theme", "animated-background", "shader", "digital-rain", "context-gauge"]
     },
     {
-      "name": "cadence",
+      "name": "usage-cadence",
       "source": { "source": "github", "repo": "MoebiuS451/claude-cadence" },
-      "description": "Cadence: a band above the prompt with 5-hour and 7-day usage, reset times and prompt-cache state. A fork of Ribbon by Jay E / RoboNuggets.",
+      "description": "Usage Cadence: a band above the prompt with 5-hour and 7-day usage, reset times and prompt-cache state. A fork of Ribbon by Jay E / RoboNuggets.",
       "author": { "name": "Olivier BERTHIER Msc", "url": "https://github.com/MoebiuS451" },
       "homepage": "https://github.com/MoebiuS451/claude-cadence",
       "repository": "https://github.com/MoebiuS451/claude-cadence",
