@@ -48,6 +48,17 @@
       "keywords": ["theme", "animated-background", "shader", "digital-rain", "context-gauge"]
     },
     {
+      "name": "desktop-moebius",
+      "source": { "source": "url", "url": "https://github.com/MoebiuS451/claude-desktop-moebius.git" },
+      "description": "Desktop Moebius: a one-sided band laid out as an infinity sign behind the Claude desktop app, its twist travelling round the loop; the context gauge is light running once round the band.",
+      "author": { "name": "Olivier BERTHIER Msc", "url": "https://github.com/MoebiuS451" },
+      "homepage": "https://github.com/MoebiuS451/claude-desktop-moebius",
+      "repository": "https://github.com/MoebiuS451/claude-desktop-moebius",
+      "license": "MIT",
+      "category": "appearance",
+      "keywords": ["theme", "animated-background", "shader", "moebius", "context-gauge"]
+    },
+    {
       "name": "usage-cadence",
       "source": { "source": "url", "url": "https://github.com/MoebiuS451/claude-usage-cadence.git" },
       "description": "Usage Cadence: a band above the prompt with 5-hour and 7-day usage, reset times and prompt-cache state. A fork of Ribbon by Jay E / RoboNuggets.",
