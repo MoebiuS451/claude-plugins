@@ -50,7 +50,7 @@
     {
       "name": "desktop-moebius",
       "source": { "source": "url", "url": "https://github.com/MoebiuS451/claude-desktop-moebius.git" },
-      "description": "Desktop Moebius: a one-sided band laid out as an infinity sign behind the Claude desktop app, its twist travelling round the loop; the context gauge is light running once round the band.",
+      "description": "Desktop Moebius: a one-sided band laid out as an infinity sign behind the Claude desktop app, its half-twist travelling round the loop; the band's edges glow with the context gauge, and the cold cache frosts it.",
       "author": { "name": "Olivier BERTHIER Msc", "url": "https://github.com/MoebiuS451" },
       "homepage": "https://github.com/MoebiuS451/claude-desktop-moebius",
       "repository": "https://github.com/MoebiuS451/claude-desktop-moebius",
